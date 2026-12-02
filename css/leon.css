@@ -10,8 +10,14 @@
     -moz-box-sizing: border-box;
     box-sizing:border-box
 }
+html{
+    scroll-behavior: smooth;
+}
 body{
     font-family: 'Work Sans', sans-serif;
+}
+section[id]{
+    scroll-margin-top: 10px;
 }
 .container{
     margin-left: auto;
@@ -75,24 +81,37 @@ body{
     align-items: center;
 }
 
-.logo{
-    width:60px
+.logo-text{
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--second-color);
+    text-decoration: none;
+}
+.logo-text span{
+    color: var(--main-color);
 }
 
 .container .links{
     position: relative;
 }
-.container .links:hover ul{
+.container .links:hover ul,
+.container .links.open ul{
     display: block
 }
 
 .container .links .icon{
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
     display: flex;
     flex-wrap: wrap;
     width:30px;
     justify-content: flex-end;
 }
-.header .links:hover .icon span:nth-child(2){
+.header .links:hover .icon span:nth-child(2),
+.header .links.open .icon span:nth-child(2){
     width:100%
  }
 
@@ -133,6 +152,7 @@ body{
     position: absolute;
     top: -20px;
     right: 5px;
+    pointer-events: none;
 }
 
 .container .links ul li:not(:last-child){
@@ -168,11 +188,25 @@ body{
     top: 50%;
     left: 50%;
     text-align: center;
-    --webkit-transform:translate(-50p%, -50px%);
+    -webkit-transform: translate(-50%, -50%);
     -moz-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
-    width: 320px;
-    max-width: 100%;
+    width: 420px;
+    max-width: 90%;
+}
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 14px 28px;
+    background-color: var(--main-color);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+.btn:hover{
+    background-color: var(--second-color);
 }
 .landing .intro-text h1{
     margin: 0;
@@ -427,8 +461,13 @@ img{
  .contact .social p{
     margin: 0 20px 0 0;
  }
- .contact .social i{
-    margin-left: 10Px;
+ .contact .social a{
+    margin-left: 10px;
+    color: var(--second-color);
+    transition: 0.3s;
+ }
+ .contact .social a:hover{
+    color: var(--main-color);
  }
 /* End contact */
 /*Start Footer*/

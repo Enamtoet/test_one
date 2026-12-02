@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>leon Template One</title>
-    <!--Main css file-->
-    <link rel="stylesheet" href="css/leon.css">
+    <title>ciaoclienti | Websites for Small Businesses</title>
+    <meta name="description" content="ciaoclienti is a small web agency that designs and builds simple, fast, affordable websites for small businesses: restaurants, shops, studios and local services.">
     <!--Render all elements normally-->
     <link rel="stylesheet" href="css/normalize.css">
-    <!--Font Awsome-->
+    <!--Font Awesome-->
     <link rel="stylesheet" href="css/all.min.css">
+    <!--Main css file-->
+    <link rel="stylesheet" href="css/leon.css">
     <!--Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,194 +19,211 @@
 </head>
 <body>
     <!--Start header-->
-    <div class="header">
-        <span
-
- class="container">
-            <img class="logo" src="images/logo.png" alt="logo">
-            <div class="links">
-                <span class="icon">
+    <header class="header">
+        <div class="container">
+            <a class="logo-text" href="#top" aria-label="ciaoclienti home">ciao<span>clienti</span></a>
+            <nav class="links">
+                <button class="icon" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
                     <span></span>
                     <span></span>
                     <span></span>
-                </span>
-                <ul>
+                </button>
+                <ul id="main-menu">
                     <li><a href="#services">services</a></li>
                     <li><a href="#portfolio">portfolio</a></li>
                     <li><a href="#about">about</a></li>
                     <li><a href="#contact">contact</a></li>
                 </ul>
-            </span>
+            </nav>
         </div>
-    </div>  
+    </header>
     <!--End header-->
-    <!-- Start landing-->
 
-    <div class="landing">
+    <!-- Start landing-->
+    <section class="landing" id="top">
         <div class="intro-text">
-            <h1>hello there</h1>
-            <P>We are Leon - Super Creative & Minimal Agency  Web Template</P>
+            <h1>Ciao!</h1>
+            <p>We build simple, beautiful websites that bring small businesses new customers.</p>
+            <a class="btn" href="#contact">Get a free quote</a>
         </div>
-    </div>
+    </section>
     <!--End landing-->
-    <!--start features-->
-    <div class="features">
+
+    <!--Start features (how it works)-->
+    <section class="features">
         <div class="container">
             <div class="feat">
-                <i class="fa-solid fa-wand-magic-sparkles fa-3x"></i>
-                <h3>Tell Us Your Idea</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
+                <i class="fa-solid fa-comments fa-3x"></i>
+                <h3>1. Tell Us About Your Business</h3>
+                <p>A short, friendly call. You tell us what you do and who your customers are. No tech knowledge needed.</p>
             </div>
             <div class="feat">
-                <i class="fa-sharp fa-solid fa-earth-africa fa-3x"></i>
-                <h3>We Will Do All The Work</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
+                <i class="fa-solid fa-pen-ruler fa-3x"></i>
+                <h3>2. We Design &amp; Build It</h3>
+                <p>We write the text, pick the photos and build your site. You review it and we adjust until you love it.</p>
             </div>
             <div class="feat">
-                <i class="fa-solid fa-house-crack fa-3x"></i>
-                <h3>Your Product is Worldwide</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab</p>
+                <i class="fa-solid fa-rocket fa-3x"></i>
+                <h3>3. You Go Online</h3>
+                <p>We publish your site on your own domain, set up Google and keep it running so you can focus on your business.</p>
             </div>
         </div>
-    </div>
+    </section>
     <!--End features-->
-    <!-- start services -->
-    <div class="services">
-            <h2 class="special-heading">Services</h2>
-            <p>Don't be busy, be productive</p>
+
+    <!-- Start services -->
+    <section class="services" id="services">
+        <h2 class="special-heading">Services</h2>
+        <p>Everything a small business needs online</p>
         <div class="container">
             <div class="service-content">
                 <div class="col">
                     <div class="srv">
-                        <i class="fa-solid fa-print fa-2x"></i>
-                        <div class="text">
-                            <h3>Graphic Design</h3>
-                            <p>Graphic design is the process of visual 
-                                communication and problem-solving 
-                                using one or more of typography, 
-                                photography and illustration.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="srv">
-                        <i class="fa-solid fa-paperclip fa-2x"></i>
-                        <div class="text">
-                            <h3>UI & UX</h3>
-                            <p>Process of enhancing user satisfaction 
-                                with a product by improving the 
-                                usability, accessibility, and pleasure 
-                                provided in the interaction.
-                            </p>
-                        </div>
-                    </div>
-                 </div>   
-                <div class="col">
-                    <div class="srv">
-                        <i class="fa-solid fa-book fa-2x"></i>
-                        <div class="text">
-                            <h3>Web Design</h3>
-                            <p>Graphic design is the process of visual 
-                                communication and problem-solving 
-                                using one or more of typography, 
-                                photography and illustration.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="srv">
                         <i class="fa-solid fa-desktop fa-2x"></i>
                         <div class="text">
-                            <h3>Web Development</h3>
-                            <p>Web development is a broad term for 
-                                the work involved in developing a web site 
-                                for the Internet or an intranet.
-                            </p>
+                            <h3>Website Design</h3>
+                            <p>A modern, professional website that looks
+                                great on phones, tablets and computers,
+                                built around your brand.</p>
                         </div>
                     </div>
-                 </div> 
-                 <div class="col">
-                    <div class="image">
-                         <img src="images/cover.jpg" alt="">
+                    <div class="srv">
+                        <i class="fa-solid fa-magnifying-glass-location fa-2x"></i>
+                        <div class="text">
+                            <h3>Local SEO &amp; Google</h3>
+                            <p>We help customers nearby find you, with
+                                search-friendly pages and a set-up
+                                Google Business Profile and map listing.</p>
+                        </div>
                     </div>
-                 </div>  
+                </div>
+                <div class="col">
+                    <div class="srv">
+                        <i class="fa-solid fa-utensils fa-2x"></i>
+                        <div class="text">
+                            <h3>Menus, Bookings &amp; Shops</h3>
+                            <p>Online menus, booking and contact forms,
+                                WhatsApp buttons or a small online shop,
+                                whatever your business needs.</p>
+                        </div>
+                    </div>
+                    <div class="srv">
+                        <i class="fa-solid fa-screwdriver-wrench fa-2x"></i>
+                        <div class="text">
+                            <h3>Hosting &amp; Care</h3>
+                            <p>Domain, hosting, security and updates
+                                taken care of. Need a change? Just send
+                                us a message.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="image">
+                        <img src="images/cover.jpg" alt="Example of a small business website on a phone">
+                    </div>
+                </div>
             </div>
         </div>
-    </div>  
+    </section>
     <!-- End services -->
+
     <!-- Start portfolio -->
-    <div class="portfolio">
+    <section class="portfolio" id="portfolio">
         <div class="container">
             <h2 class="special-heading">Portfolio</h2>
-            <p>If you do it right, it will last forever.</p>
+            <p>Sites made for real, everyday businesses</p>
             <div class="portfolio-content">
                 <div class="card">
-                    <img src="images/portfolio3.jpg" alt="">
+                    <img src="images/portfolio1.jpg" alt="Healthy salmon and quinoa bowl">
                     <div class="info">
-                        <h3>Project Here</h3>
-                        <p>My creative ability is very difficult to measure because it can 
-                            manifest in so many surprising and.</p>
+                        <h3>Healthy Café</h3>
+                        <p>A fresh one-page site with the daily menu, opening hours and a map to find the café.</p>
                     </div>
                 </div>
                 <div class="card">
-                    <img src="images/portfolio2.jpg" alt="">
+                    <img src="images/portfolio2.jpg" alt="Bowl of lentil soup with fresh vegetables">
                     <div class="info">
-                        <h3>Project Here</h3>
-                        <p>My creative ability is very difficult to measure because it can 
-                            manifest in so many surprising and.</p>
+                        <h3>Family Trattoria</h3>
+                        <p>A warm website with an online menu and a table booking form for a family restaurant.</p>
                     </div>
                 </div>
                 <div class="card">
-                    <img src="images/portfolio3.jpg" alt="">
+                    <img src="images/portfolio3.jpg" alt="Grilled meat with dipping sauce and vegetables">
                     <div class="info">
-                        <h3>Project Here</h3>
-                        <p>My creative ability is very difficult to measure because it can 
-                            manifest in so many surprising and.</p>
+                        <h3>Street Food Grill</h3>
+                        <p>A bold, mobile-first site with WhatsApp ordering and links to delivery apps.</p>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End portfolio -->
+
     <!-- Start about -->
-    <div class="about">
+    <section class="about" id="about">
         <div class="container">
             <h2 class="special-heading">About</h2>
-            <p>Less is more work</p>
+            <p>Small team, big care</p>
             <div class="about-content">
                 <div class="image">
-                    <img src="images/about.jpg" alt="">
+                    <img src="images/about.jpg" alt="The ciaoclienti team">
                 </div>
                 <div class="text">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias rerum eius quisquam. Sequi vero laborum provident molestias dolore distinctio sit, aperiam deleniti ut dolor inventore modi porro debitis mollitia odit.</p>
+                    <p>ciaoclienti is a small web agency that helps small businesses say "ciao" to new customers. We work with restaurants, cafés, shops, studios and local services that need a great website without the big-agency price or the jargon.</p>
                     <hr>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus facere in nulla a, consectetur labore error nihil mollitia, dignissimos eum dolores sint odio blanditiis voluptatum at itaque consequuntur delectus quidem.</p>
+                    <p>You get one point of contact, clear prices and a site you are proud to share. We handle the design, the text, the technical set-up and the care afterwards, so you can get back to running your business.</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End about -->
+
     <!-- Start contact -->
-    <div class="contact">
+    <section class="contact" id="contact">
         <div class="container">
             <h2 class="special-heading">Contact</h2>
-            <p>We are born to create</p>
+            <p>Let's build your website together</p>
             <div class="info">
-                <p class="label">Feel free to drop us a line at:</p>
-                <a href="#">leonagency@mail.com</a>
+                <p class="label">Ask us for a free quote:</p>
+                <a href="mailto:info@ciaoclienti.com">info@ciaoclienti.com</a>
             </div>
             <div class="social">
                 <p>Find us on social networks</p>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-twitter"></i>
-                <i class="fa-brands fa-instagram"></i>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End contact -->
+
     <!-- Start footer -->
-    <div class="footer">
-            &copy; 2019 - <span>Leon</span>,All Right Reserved
-    </div>
+    <footer class="footer">
+        &copy; <span id="year">2026</span> - <span>ciaoclienti</span>. All rights reserved.
+    </footer>
     <!-- End footer -->
 
+    <script>
+        // Mobile-friendly menu: toggle on tap/click, close after choosing a link
+        (function () {
+            var nav = document.querySelector('.header .links');
+            var btn = nav.querySelector('.icon');
+            function setOpen(open) {
+                nav.classList.toggle('open', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+            btn.addEventListener('click', function (e) {
+                e.stopPropagation();
+                setOpen(!nav.classList.contains('open'));
+            });
+            nav.querySelectorAll('ul a').forEach(function (a) {
+                a.addEventListener('click', function () { setOpen(false); });
+            });
+            document.addEventListener('click', function (e) {
+                if (!nav.contains(e.target)) setOpen(false);
+            });
+            document.getElementById('year').textContent = new Date().getFullYear();
+        })();
+    </script>
 </body>
 </html>
