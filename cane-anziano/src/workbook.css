@@ -58,12 +58,16 @@ div.box p { font-size: 8.8pt; line-height: 1.45; }
 .opt li { display: flex; gap: 2.5mm; align-items: center; }
 .dear { font-family: "Caladea", serif; font-size: 13pt; font-style: italic; }
 .sign { text-align: right; font-family: "Caladea", serif; font-style: italic; font-size: 12pt; color: var(--gold); }
-.cover { background: var(--ink); color: #f5ede0; justify-content: center; padding: 0; }
+.cover { background: #241b47; color: #f5ede0; justify-content: center; padding: 0; position: relative; }
+.cover svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cover .ci { position: relative; justify-content: flex-start; border-color: rgba(255,207,125,.5); padding-top: 22mm; }
+.cover .cs, .cover .owner { text-shadow: 0 2px 12px rgba(30,15,40,.6); }
+.cover .owner { margin-top: auto; }
 .ci { margin: 16mm; border: 1px solid rgba(217,189,140,.6); border-radius: 6mm; flex: 1; display: flex; flex-direction: column;
   align-items: center; justify-content: center; text-align: center; gap: 8mm; padding: 20mm; }
-.k { text-transform: uppercase; letter-spacing: .2em; font-size: 9pt; color: #d9bd8c; }
+.k { text-transform: uppercase; letter-spacing: .2em; font-size: 9pt; color: #ffd9a8; }
 .k.small { font-size: 7.5pt; margin-top: 18mm; }
-.cover h1 { font-size: 60pt; font-weight: 200; line-height: 1; color: #fff; }
+.cover h1 { font-family: "Caladea", serif; font-size: 62pt; font-weight: 700; line-height: .95; color: #fff; text-shadow: 0 4px 30px rgba(60,20,60,.45); }
 .cs { font-family: "Caladea", serif; font-style: italic; font-size: 14pt; color: #e9dfcf; }
 .owner { width: 70%; display: flex; flex-direction: column; gap: 3mm; margin-top: 12mm; font-size: 9pt; }
 .owner .ln { border-color: #d9bd8c; height: 10mm; }

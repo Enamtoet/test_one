@@ -1,0 +1,33 @@
+<svg class="art" viewBox="0 0 643 907" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#241b47"/><stop offset=".38" stop-color="#6b3a74"/>
+        <stop offset=".6" stop-color="#d4606a"/><stop offset=".74" stop-color="#f59a5b"/><stop offset="1" stop-color="#ffc874"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#fff1c4" stop-opacity="1"/><stop offset=".45" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb066" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="643" height="907" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".8"><circle cx="70" cy="60" r="1.6"/><circle cx="140" cy="120" r="1.2"/><circle cx="560" cy="80" r="1.8"/><circle cx="600" cy="170" r="1.1"/><circle cx="40" cy="210" r="1.1"/><circle cx="500" cy="30" r="1.2"/><circle cx="250" cy="40" r="1"/></g>
+    <circle cx="321" cy="612" r="230" fill="url(#glow)"/>
+    <circle cx="321" cy="612" r="118" fill="#ffe3a0"/>
+    <path d="M0 700 Q160 640 321 655 T643 690 L643 907 L0 907 Z" fill="#2a1a33"/>
+    <path d="M0 735 Q200 690 400 720 T643 715 L643 907 L0 907 Z" fill="#1c1226"/>
+    <!-- persona seduta di spalle, testa inclinata verso il cane -->
+    <g fill="#1d1328">
+      <circle cx="288" cy="540" r="22"/>
+      <path d="M277 556 L299 556 L301 574 L275 574 Z"/>
+      <path d="M226 668 C224 640 230 600 246 586 C258 576 270 572 288 570 C306 572 320 578 330 590 C340 604 342 640 340 668 Z"/>
+      <path d="M326 596 C346 600 362 604 382 606" stroke="#1d1328" stroke-width="17" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- cane seduto di spalle, appoggiato alla persona -->
+    <g fill="#1d1328">
+      <path d="M356 670 C346 636 352 606 384 598 C416 602 430 632 424 670 Z"/>
+      <g transform="rotate(-12 382 572)">
+        <circle cx="382" cy="572" r="21"/>
+        <ellipse cx="363" cy="579" rx="8" ry="18" transform="rotate(20 363 579)"/>
+        <ellipse cx="401" cy="579" rx="8" ry="18" transform="rotate(-20 401 579)"/>
+      </g>
+      <path d="M420 662 C442 666 460 658 470 646" stroke="#1d1328" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+    <path d="M335 512 l-13 -13 a8 8 0 0 1 13 -10 a8 8 0 0 1 13 10 z" fill="#ff8f86"/>
+  </svg>

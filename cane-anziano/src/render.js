@@ -15,12 +15,23 @@ const footer = `<div style="width:100%;font-family:Inter,sans-serif;font-size:7.
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 643, height: 907 } });
 
-  // --- Ebook: copertina senza numero di pagina + corpo con numeri, poi unione
+  // --- Copertina scelta (COVER=a|b|c, predefinita a = tramonto) + alternative in assets/
+  const cover = process.env.COVER || 'a';
+  const hi = await browser.newPage({ viewport: { width: 643, height: 907 }, deviceScaleFactor: 2 });
+  await hi.goto('file://' + path.join(__dirname, 'covers.html'));
+  await hi.evaluate(() => document.fonts.ready);
+  require('fs').mkdirSync(out('assets/copertine-alternative'), { recursive: true });
+  for (const id of ['a', 'b', 'c'])
+    await (await hi.$('#' + id)).screenshot({ path: out(`assets/copertine-alternative/copertina-${id}.png`) });
+  await (await hi.$('#' + cover)).screenshot({ path: out('assets/copertina-ebook.png') });
+  await hi.addStyleTag({ content: `@page{size:170mm 240mm;margin:0} body{background:none} .cv{margin:0} .cv:not(#${cover}){display:none}` });
+  await hi.pdf({ path: path.join(tmp, 'cover.pdf'), preferCSSPageSize: true, printBackground: true });
+  await hi.close();
+
+  // --- Ebook: corpo con numeri di pagina
   await page.goto('file://' + path.join(__dirname, 'ebook.html'));
   await page.evaluate(() => document.fonts.ready);
-  await page.screenshot({ path: out('assets/copertina-ebook.png'), clip: { x: 0, y: 0, width: 643, height: 907 } });
-  await page.pdf({ path: path.join(tmp, 'cover.pdf'), preferCSSPageSize: true, printBackground: true, pageRanges: '1' });
-  await page.addStyleTag({ content: '.cover{display:none!important} .cover + .chapter{break-before:auto}' });
+  await page.addStyleTag({ content: 'body > .chapter:first-of-type{break-before:auto}' });
   await page.pdf({ path: path.join(tmp, 'body.pdf'), preferCSSPageSize: true, printBackground: true,
     displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: footer });
 

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Copertine</title>
+<style>
+  body { margin: 0; background: #888; }
+  .cv { width: 643px; height: 907px; position: relative; overflow: hidden; font-family: "Inter", sans-serif; margin-bottom: 20px; }
+  .cv svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .t { position: absolute; left: 0; right: 0; text-align: center; }
+  .kick { font-size: 13px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; }
+  .title { font-family: "Caladea", Georgia, serif; font-weight: 700; line-height: .92; margin: 10px 0 0; }
+  .sub { font-family: "Caladea", Georgia, serif; font-style: italic; font-size: 21px; line-height: 1.35; padding: 0 60px; }
+  .badge { display: inline-block; padding: 9px 20px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+
+  /* A: tramonto */
+  #a .kick { color: #ffd9a8; }
+  #a .title { color: #fff; font-size: 96px; text-shadow: 0 4px 30px rgba(60,20,60,.45); }
+  #a .title em { color: #ffcf7d; }
+  #a .sub { color: #f3e6ff; }
+  #a .badge { background: #ffcf7d; color: #2b1d3d; }
+
+  /* B: ritratto */
+  #b { background: #f4c552; }
+  #b .kick { color: #7a3f1f; }
+  #b .title { color: #2a1d14; font-size: 78px; }
+  #b .title em { color: #b0473a; }
+  #b .sub { color: #3d2a1c; }
+  #b .badge { background: #2a1d14; color: #f4c552; }
+
+  /* C: ritratto su verde profondo */
+  #c { background: #1f4a46; }
+  #c .kick { color: #f4c552; }
+  #c .title { color: #fff7ea; font-size: 78px; }
+  #c .title em { color: #f4c552; }
+  #c .sub { color: #d8ebe5; }
+  #c .badge { background: #f4c552; color: #1f4a46; }
+</style></head>
+<body>
+
+<!-- ================= A · TRAMONTO ================= -->
+<div class="cv" id="a">
+  <svg class="art" viewBox="0 0 643 907">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#241b47"/><stop offset=".38" stop-color="#6b3a74"/>
+        <stop offset=".6" stop-color="#d4606a"/><stop offset=".74" stop-color="#f59a5b"/><stop offset="1" stop-color="#ffc874"/>
+      </linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#fff1c4" stop-opacity="1"/><stop offset=".45" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb066" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="643" height="907" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".8"><circle cx="70" cy="60" r="1.6"/><circle cx="140" cy="120" r="1.2"/><circle cx="560" cy="80" r="1.8"/><circle cx="600" cy="170" r="1.1"/><circle cx="40" cy="210" r="1.1"/><circle cx="500" cy="30" r="1.2"/><circle cx="250" cy="40" r="1"/></g>
+    <circle cx="321" cy="612" r="230" fill="url(#glow)"/>
+    <circle cx="321" cy="612" r="118" fill="#ffe3a0"/>
+    <path d="M0 700 Q160 640 321 655 T643 690 L643 907 L0 907 Z" fill="#2a1a33"/>
+    <path d="M0 735 Q200 690 400 720 T643 715 L643 907 L0 907 Z" fill="#1c1226"/>
+    <!-- persona seduta di spalle, testa inclinata verso il cane -->
+    <g fill="#1d1328">
+      <circle cx="288" cy="540" r="22"/>
+      <path d="M277 556 L299 556 L301 574 L275 574 Z"/>
+      <path d="M226 668 C224 640 230 600 246 586 C258 576 270 572 288 570 C306 572 320 578 330 590 C340 604 342 640 340 668 Z"/>
+      <path d="M326 596 C346 600 362 604 382 606" stroke="#1d1328" stroke-width="17" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- cane seduto di spalle, appoggiato alla persona -->
+    <g fill="#1d1328">
+      <path d="M356 670 C346 636 352 606 384 598 C416 602 430 632 424 670 Z"/>
+      <g transform="rotate(-12 382 572)">
+        <circle cx="382" cy="572" r="21"/>
+        <ellipse cx="363" cy="579" rx="8" ry="18" transform="rotate(20 363 579)"/>
+        <ellipse cx="401" cy="579" rx="8" ry="18" transform="rotate(-20 401 579)"/>
+      </g>
+      <path d="M420 662 C442 666 460 658 470 646" stroke="#1d1328" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+    <path d="M335 512 l-13 -13 a8 8 0 0 1 13 -10 a8 8 0 0 1 13 10 z" fill="#ff8f86"/>
+  </svg>
+  <div class="t" style="top:62px"><div class="kick">La guida per chi ama un cane anziano</div>
+    <h1 class="title">Ancora<br><em>Insieme</em></h1></div>
+  <div class="t" style="bottom:54px"><p class="sub">Prendersi cura di lui negli anni d'argento,<br>con amore, fino all'ultimo giorno.</p>
+    <span class="badge">+ Quaderno stampabile incluso</span></div>
+</div>
+
+<!-- ================= B / C · RITRATTO DEL CANE ================= -->
+<template id="dog">
+  <svg class="art" viewBox="0 0 643 907">
+    <!-- corpo -->
+    <path d="M120 907 C130 780 220 700 321 700 C422 700 512 780 522 907 Z" fill="#d79a5c"/>
+    <path d="M250 907 C262 820 290 760 321 755 C352 760 380 820 392 907 Z" fill="#f1ebe2"/>
+    <!-- orecchie -->
+    <path d="M196 432 C130 452 104 566 132 676 C150 728 206 712 214 660 C220 590 222 508 240 455 Z" fill="#8f5a31"/>
+    <path d="M446 432 C512 452 538 566 510 676 C492 728 436 712 428 660 C422 590 420 508 402 455 Z" fill="#8f5a31"/>
+    <!-- testa -->
+    <ellipse cx="321" cy="545" rx="150" ry="165" fill="#d79a5c"/>
+    <!-- muso e striscia grigio-bianchi -->
+    <path d="M321 392 C296 450 290 560 296 590 L346 590 C352 560 346 450 321 392 Z" fill="#f1ebe2"/>
+    <ellipse cx="321" cy="640" rx="104" ry="80" fill="#f1ebe2"/>
+    <ellipse cx="321" cy="648" rx="118" ry="86" fill="#ddd5ca"/>
+    <ellipse cx="321" cy="640" rx="96" ry="74" fill="#f1ebe2"/>
+    <g fill="#c9bfb2"><circle cx="268" cy="640" r="3"/><circle cx="282" cy="655" r="3"/><circle cx="262" cy="660" r="2.6"/><circle cx="374" cy="640" r="3"/><circle cx="360" cy="655" r="3"/><circle cx="380" cy="660" r="2.6"/></g>
+    <!-- occhi dolci e assonnati, sopracciglia grigie -->
+    <circle cx="266" cy="526" r="17" fill="#2a1d14"/><circle cx="376" cy="526" r="17" fill="#2a1d14"/>
+    <circle cx="271" cy="530" r="4.5" fill="#fff"/><circle cx="381" cy="530" r="4.5" fill="#fff"/>
+    <path d="M246 524 C248 502 284 502 286 524 Z" fill="#c98d52"/><path d="M356 524 C358 502 394 502 396 524 Z" fill="#c98d52"/>
+    <path d="M246 524 Q266 516 286 524" stroke="#2a1d14" stroke-width="3" fill="none"/><path d="M356 524 Q376 516 396 524" stroke="#2a1d14" stroke-width="3" fill="none"/>
+    <path d="M240 494 Q262 480 290 492" stroke="#ece6dc" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M352 492 Q380 480 402 494" stroke="#ece6dc" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <!-- naso e bocca -->
+    <path d="M288 596 C288 578 354 578 354 596 C354 616 334 628 321 628 C308 628 288 616 288 596 Z" fill="#2a1d14"/>
+    <ellipse cx="308" cy="592" rx="9" ry="5" fill="#5a4636"/>
+    <path d="M321 628 L321 650 M321 650 C304 668 282 666 270 652 M321 650 C338 668 360 666 372 652" stroke="#2a1d14" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <path d="M306 664 C306 690 336 690 336 664 Z" fill="#e57f7f"/>
+    <!-- collare con medaglietta a cuore -->
+    <path d="M196 706 Q321 774 446 706" stroke="#b0473a" stroke-width="24" fill="none" stroke-linecap="round"/>
+    <circle cx="321" cy="752" r="7" fill="#e7c46b"/>
+    <path d="M321 805 l-22 -22 a13 13 0 0 1 22 -16 a13 13 0 0 1 22 16 z" fill="#e7c46b" stroke="#b58c34" stroke-width="2"/>
+  </svg>
+</template>
+
+<div class="cv" id="b"><div class="dog"></div>
+  <div class="t" style="top:48px"><div class="kick">La guida per chi ama un cane anziano</div>
+    <h1 class="title">Ancora <em>Insieme</em></h1>
+    <p class="sub" style="margin-top:14px">Prendersi cura di lui negli anni d'argento,<br>con amore, fino all'ultimo giorno.</p></div>
+  <div class="t" style="bottom:36px"><span class="badge">Ebook + quaderno stampabile</span></div>
+</div>
+
+<div class="cv" id="c"><div class="dog"></div>
+  <div class="t" style="top:48px"><div class="kick">La guida per chi ama un cane anziano</div>
+    <h1 class="title">Ancora <em>Insieme</em></h1>
+    <p class="sub" style="margin-top:14px">Prendersi cura di lui negli anni d'argento,<br>con amore, fino all'ultimo giorno.</p></div>
+  <div class="t" style="bottom:36px"><span class="badge">Ebook + quaderno stampabile</span></div>
+</div>
+
+<script>
+  const tpl = document.getElementById('dog');
+  document.querySelectorAll('.dog').forEach(d => d.replaceWith(tpl.content.cloneNode(true)));
+</script>
+</body></html>

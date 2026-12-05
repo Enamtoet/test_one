@@ -35,7 +35,7 @@ def note(text):
 
 # copertina
 pages.append(
-    '<section class="page cover"><div class="ci">'
+    '<section class="page cover">' + (HERE / "cover-art-sunset.svg").read_text(encoding="utf-8") + '<div class="ci">'
     '<p class="k">Quaderno stampabile</p><h1>I giorni<br>d\'argento</h1>'
     '<p class="cs">Il diario per accompagnare il tuo cane anziano<br>con attenzione, serenità e amore.</p>'
     '<div class="owner"><span>Il quaderno di</span><span class="ln"></span></div>'
