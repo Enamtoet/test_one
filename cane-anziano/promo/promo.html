@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Promo Ancora Insieme · 9:16</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #stage { width: 1080px; height: 1920px; position: relative; overflow: hidden; font-family: "Inter", sans-serif; color: #fff; }
+  #bg { position: absolute; inset: 0; animation: kenburns 28s linear both; transform-origin: 50% 70%; }
+  #bg svg { width: 100%; height: 100%; display: block; }
+  #shade { position: absolute; inset: 0; background: rgba(22, 12, 38, .72); animation: shadeIn 1.2s ease 13s both; }
+  #topshade { position: absolute; inset: 0 0 auto 0; height: 1100px; background: linear-gradient(rgba(20,12,40,.55), rgba(20,12,40,0)); }
+
+  .scene { position: absolute; left: 90px; right: 90px; top: 250px; text-align: center; opacity: 0;
+    animation: fadeUp .9s cubic-bezier(.2,.7,.2,1) var(--in) both, fadeOut .5s ease-in var(--out) forwards; }
+  .item { opacity: 0; animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) var(--d) both; }
+  .kick { font-size: 30px; letter-spacing: .28em; text-transform: uppercase; color: #ffd9a8; font-weight: 600; }
+  .big { font-family: "Caladea", Georgia, serif; font-weight: 700; font-size: 104px; line-height: 1.05; margin: 30px 0 0;
+    text-shadow: 0 6px 40px rgba(40,10,50,.6); }
+  .mid { font-family: "Caladea", Georgia, serif; font-size: 78px; line-height: 1.15; font-weight: 700; text-shadow: 0 6px 30px rgba(40,10,50,.6); margin: 0 0 34px; }
+  .gold { color: #ffcf7d; }
+  em { font-style: italic; }
+  .sub { font-size: 42px; line-height: 1.4; color: #f3e6ff; margin-top: 30px; }
+
+  .book { display: flex; justify-content: center; align-items: flex-end; gap: 0; margin-top: 20px; height: 900px; position: relative; }
+  .book img { border-radius: 10px; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
+  .book .eb { width: 560px; position: relative; z-index: 2; animation: pop 1s cubic-bezier(.2,.9,.25,1.2) 13.6s both; }
+  .book .wb { width: 400px; position: absolute; right: 30px; bottom: 30px; transform: rotate(8deg); z-index: 1; opacity: .95;
+    animation: slideIn 1s cubic-bezier(.2,.8,.2,1) 14.4s both; }
+  .ptitle { font-family: "Caladea", serif; font-size: 88px; font-weight: 700; margin-top: 50px; line-height: 1; }
+  .ptitle em { color: #ffcf7d; }
+
+  .list { list-style: none; padding: 0; margin: 40px 0 0; text-align: left; display: inline-block; }
+  .list li { font-size: 50px; line-height: 1.25; margin: 0 0 34px; display: flex; gap: 28px; align-items: center; }
+  .list li span.t { width: 64px; height: 64px; border-radius: 50%; background: #ffcf7d; color: #2b1d3d; display: flex; align-items: center;
+    justify-content: center; font-size: 36px; font-weight: 800; flex: none; }
+  .pill { display: inline-block; background: #ffcf7d; color: #2b1d3d; font-weight: 800; border-radius: 999px; }
+  .extra { font-size: 40px; padding: 18px 40px; margin-top: 20px; }
+
+  .cta-word { font-size: 150px; letter-spacing: .04em; padding: 30px 80px; margin: 40px 0 0;
+    animation: fadeUp .8s cubic-bezier(.2,.7,.2,1) 23.4s both, pulse 1.2s ease-in-out 24.4s infinite; box-shadow: 0 20px 60px rgba(255,190,110,.45); }
+  .arrow { font-size: 120px; margin-top: 60px; animation: fadeUp .6s ease 24.6s both, bounce 1s ease-in-out 25.2s infinite; }
+  .brand { position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-size: 30px; letter-spacing: .3em; text-transform: uppercase;
+    color: #ffd9a8; opacity: 0; animation: fadeUp .8s ease 25s both; }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: none; } }
+  @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; transform: translateY(-30px); } }
+  @keyframes kenburns { from { transform: scale(1.12) translateY(40px); } to { transform: scale(1) translateY(0); } }
+  @keyframes shadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pop { from { opacity: 0; transform: scale(.6) translateY(120px); } to { opacity: 1; transform: none; } }
+  @keyframes slideIn { from { opacity: 0; transform: translateX(200px) rotate(20deg); } to { opacity: .95; transform: rotate(8deg); } }
+  @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+  @keyframes bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(26px); } }
+</style></head>
+<body>
+<div id="stage">
+  <div id="bg"><!--ART--></div>
+  <div id="topshade"></div>
+  <div id="shade"></div>
+
+  <!-- 1 · Gancio (0–4s) -->
+  <div class="scene" style="--in:.2s; --out:3.8s; top:300px">
+    <div class="kick">Per chi ama un cane anziano</div>
+    <div class="big">Il suo muso<br>è diventato<br><span class="gold"><em>bianco?</em></span></div>
+  </div>
+
+  <!-- 2 · Riconoscimento (4–9.5s) -->
+  <div class="scene" style="--in:4.2s; --out:9.2s; top:320px">
+    <p class="mid item" style="--d:4.3s">Si alza più lentamente.</p>
+    <p class="mid item" style="--d:5.6s">Dorme di più.</p>
+    <p class="mid item" style="--d:6.9s">A volte si perde<br>in casa.</p>
+  </div>
+
+  <!-- 3 · Svolta emotiva (9.5–13s) -->
+  <div class="scene" style="--in:9.6s; --out:12.8s; top:330px">
+    <p class="mid">Non è sempre<br>«solo vecchiaia».</p>
+    <p class="mid gold item" style="--d:10.9s"><em>Spesso è dolore<br>che non sa dirti.</em></p>
+  </div>
+
+  <!-- 4 · Prodotto (13.5–18s) -->
+  <div class="scene" style="--in:13.4s; --out:18s; top:170px">
+    <div class="book"><img class="wb" src="../assets/quaderno-copertina.png" alt=""><img class="eb" src="../assets/copertina-ebook.png" alt=""></div>
+    <div class="sub item" style="--d:15s">La guida in italiano per prendersi cura di lui,<br><span class="gold">con amore, fino all'ultimo giorno.</span></div>
+  </div>
+
+  <!-- 5 · Contenuto (18–23s) -->
+  <div class="scene" style="--in:18.2s; --out:22.8s; top:260px">
+    <div class="ptitle">Ancora <em>Insieme</em></div>
+    <ul class="list">
+      <li class="item" style="--d:18.8s"><span class="t">✓</span>Riconoscere il dolore</li>
+      <li class="item" style="--d:19.4s"><span class="t">✓</span>Casa, pappa e movimento</li>
+      <li class="item" style="--d:20s"><span class="t">✓</span>Demenza senile</li>
+      <li class="item" style="--d:20.6s"><span class="t">✓</span>Qualità della vita</li>
+      <li class="item" style="--d:21.2s"><span class="t">✓</span>L'ultimo saluto, con amore</li>
+    </ul>
+    <div class="item" style="--d:21.8s"><span class="pill extra">+ quaderno stampabile incluso</span></div>
+  </div>
+
+  <!-- 6 · Invito all'azione (23–28s) -->
+  <div class="scene" style="--in:22.9s; --out:60s; top:330px">
+    <p class="mid">Vuoi la guida?</p>
+    <p class="mid" style="font-size:70px">Scrivi nei commenti</p>
+    <div><span class="pill cta-word">INSIEME</span></div>
+    <p class="sub item" style="--d:24.2s; font-size:46px">e ti mando il link in privato 💌</p>
+    <div class="arrow">👇</div>
+  </div>
+  <div class="brand">Ancora Insieme</div>
+</div>
+</body></html>
